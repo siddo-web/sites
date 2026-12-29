@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EU Prospect Previews — Niche-Matched Color Themes (v5)</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background: #f6f7f9; color: #161b26; margin: 0; padding: 48px 24px; }
+    .wrap { max-width: 1180px; margin: 0 auto; }
+    h1 { font-size: 2.1rem; margin: 0 0 8px; letter-spacing: -0.02em; }
+    p { color: #525d70; margin: 0 0 22px; }
+    .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 26px; }
+    .filter-btn { border: 1px solid rgba(22,27,38,0.14); background: #fff; color: #161b26; padding: 8px 14px; border-radius: 999px; font-size: 12.5px; font-weight: 600; cursor: pointer; }
+    .filter-btn.active { background: #161b26; color: #fff; border-color: #161b26; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 18px; }
+    .card { display: block; overflow: hidden; padding: 0 0 20px; border-radius: 14px; background: #fff; border: 1px solid rgba(22,27,38,0.1); text-decoration: none; color: inherit; box-shadow: 0 10px 26px rgba(22,27,38,0.06); transition: transform 0.2s, box-shadow 0.2s; }
+    .card:hover { transform: translateY(-3px); box-shadow: 0 16px 34px rgba(22,27,38,0.11); }
+    .swatch-bar { height: 6px; width: 100%; margin-bottom: 16px; }
+    .meta, h3, .niche { padding: 0 20px; }
+    .meta { font-size: 11px; color: #647084; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 6px; font-weight: 700; }
+    .card h3 { font-size: 16px; margin: 0 0 8px; }
+    .niche { font-size: 12.5px; color: #525d70; }
+    .theme-chip { font-weight: 600; color: #161b26; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>EU Prospect Previews — Niche-Matched Themes (v5)</h1>
+    <p>20 localized European preview sites with authentic industry color palettes, 13 polished sections, verified Pexels CDN images, and WhatsApp +92 321 2488423.</p>
+    <div class="filters"><button class="filter-btn active" data-filter="all">All (20)</button><button class="filter-btn" data-filter="Dental">Dental</button><button class="filter-btn" data-filter="Hair/Nails Salon">Hair/Nails Salon</button><button class="filter-btn" data-filter="Jewelry">Jewelry</button><button class="filter-btn" data-filter="Legal">Legal</button><button class="filter-btn" data-filter="Physiotherapy">Physiotherapy</button><button class="filter-btn" data-filter="Real Estate">Real Estate</button><button class="filter-btn" data-filter="Restaurant">Restaurant</button><button class="filter-btn" data-filter="Veterinary">Veterinary</button></div>
+    <div class="grid" id="grid">
+      <a class="card" data-niche="Dental" data-country="Italy" href="./studio-dentistico-dr-usoni-milan/">
+        <div class="swatch-bar" style="background:#0f8b8d;"></div>
+        <div class="meta">P-01 • Milan, Italy</div>
+        <h3>Studio Dentistico Dr. Usoni</h3>
+        <div class="niche">Dental • <span class="theme-chip">Clinical Teal &amp; White</span></div>
+      </a>
+      <a class="card" data-niche="Physiotherapy" data-country="Italy" href="./arcuri-fisioterapia-bologna/">
+        <div class="swatch-bar" style="background:#2f7a5b;"></div>
+        <div class="meta">P-02 • Bologna, Italy</div>
+        <h3>Studio di Fisioterapia Dott. Pasquale Arcuri</h3>
+        <div class="niche">Physiotherapy • <span class="theme-chip">Botanical Sage &amp; Cream</span></div>
+      </a>
+      <a class="card" data-niche="Real Estate" data-country="Italy" href="./fiflor-immobiliare-florence/">
+        <div class="swatch-bar" style="background:#9e7733;"></div>
+        <div class="meta">P-03 • Florence, Italy</div>
+        <h3>Fi.Flor Agenzia Immobiliare (Fi.Flor srl)</h3>
+        <div class="niche">Real Estate • <span class="theme-chip">Architectural Ivory &amp; Navy</span></div>
+      </a>
+      <a class="card" data-niche="Legal" data-country="Italy" href="./studio-legale-armandola-rome/">
+        <div class="swatch-bar" style="background:#7a2e3a;"></div>
+        <div class="meta">P-04 • Rome, Italy</div>
+        <h3>Studio Legale Armandola Marzano De Renzis</h3>
+        <div class="niche">Legal • <span class="theme-chip">Executive Parchment &amp; Burgundy</span></div>
+      </a>
+      <a class="card" data-niche="Restaurant" data-country="Italy" href="./osteria-la-traviata-bologna/">
+        <div class="swatch-bar" style="background:#b5452e;"></div>
+        <div class="meta">P-05 • Bologna, Italy</div>
+        <h3>Osteria La Traviata</h3>
+        <div class="niche">Restaurant • <span class="theme-chip">Tuscan Cream &amp; Terracotta</span></div>
+      </a>
+      <a class="card" data-niche="Hair/Nails Salon" data-country="Italy" href="./extro-parrucchieri-milan/">
+        <div class="swatch-bar" style="background:#b24c6d;"></div>
+        <div class="meta">P-06 • Milan, Italy</div>
+        <h3>Extro Parrucchieri Milano</h3>
+        <div class="niche">Hair/Nails Salon • <span class="theme-chip">Boutique Blush &amp; Rose</span></div>
+      </a>
+      <a class="card" data-niche="Jewelry" data-country="Italy" href="./marco-baroni-orafi-florence/">
+        <div class="swatch-bar" style="background:#d4af37;"></div>
+        <div class="meta">P-07 • Florence, Italy</div>
+        <h3>Antica Bottega Degli Orafi di Marco Baroni</h3>
+        <div class="niche">Jewelry • <span class="theme-chip">Atelier Obsidian &amp; Gold</span></div>
+      </a>
+      <a class="card" data-niche="Dental" data-country="Germany" href="./zahnarztpraxis-jaenicke-berlin/">
+        <div class="swatch-bar" style="background:#0f8b8d;"></div>
+        <div class="meta">P-08 • Berlin, Germany</div>
+        <h3>Zahnarztpraxis ZA Nico Jänicke</h3>
+        <div class="niche">Dental • <span class="theme-chip">Clinical Teal &amp; White</span></div>
+      </a>
+      <a class="card" data-niche="Physiotherapy" data-country="Germany" href="./praxis-nast-kolb-munich/">
+        <div class="swatch-bar" style="background:#2f7a5b;"></div>
+        <div class="meta">P-09 • Munich, Germany</div>
+        <h3>Physiotherapeutische Praxis Nast-Kolb</h3>
+        <div class="niche">Physiotherapy • <span class="theme-chip">Botanical Sage &amp; Cream</span></div>
+      </a>
+      <a class="card" data-niche="Real Estate" data-country="Germany" href="./nicole-jaeschke-immobilien-hamburg/">
+        <div class="swatch-bar" style="background:#9e7733;"></div>
+        <div class="meta">P-10 • Hamburg, Germany</div>
+        <h3>Nicole Jaeschke Immobilien GbR</h3>
+        <div class="niche">Real Estate • <span class="theme-chip">Architectural Ivory &amp; Navy</span></div>
+      </a>
+      <a class="card" data-niche="Legal" data-country="Germany" href="./kuegel-hein-goebel-frankfurt/">
+        <div class="swatch-bar" style="background:#7a2e3a;"></div>
+        <div class="meta">P-11 • Frankfurt, Germany</div>
+        <h3>Kügel Hein Göbel Rechtsanwälte PartG mbB</h3>
+        <div class="niche">Legal • <span class="theme-chip">Executive Parchment &amp; Burgundy</span></div>
+      </a>
+      <a class="card" data-niche="Veterinary" data-country="Germany" href="./tierarzt-albrecht-berlin/">
+        <div class="swatch-bar" style="background:#1e6fa3;"></div>
+        <div class="meta">P-12 • Berlin, Germany</div>
+        <h3>Kleintierpraxis Dr. med. vet. Sven Albrecht</h3>
+        <div class="niche">Veterinary • <span class="theme-chip">Pet Care Sky &amp; White</span></div>
+      </a>
+      <a class="card" data-niche="Restaurant" data-country="Germany" href="./trattoria-bellini-munich/">
+        <div class="swatch-bar" style="background:#b5452e;"></div>
+        <div class="meta">P-13 • Munich, Germany</div>
+        <h3>Trattoria Bellini (TNT Restaurant GmbH)</h3>
+        <div class="niche">Restaurant • <span class="theme-chip">Tuscan Cream &amp; Terracotta</span></div>
+      </a>
+      <a class="card" data-niche="Hair/Nails Salon" data-country="Germany" href="./angelas-nagelstudio-hamburg/">
+        <div class="swatch-bar" style="background:#b24c6d;"></div>
+        <div class="meta">P-14 • Hamburg, Germany</div>
+        <h3>Angela&#x27;s Nagelstudio Hair &amp; More</h3>
+        <div class="niche">Hair/Nails Salon • <span class="theme-chip">Boutique Blush &amp; Rose</span></div>
+      </a>
+      <a class="card" data-niche="Dental" data-country="Spain" href="./clinica-dental-odontal-madrid/">
+        <div class="swatch-bar" style="background:#0f8b8d;"></div>
+        <div class="meta">P-15 • Madrid, Spain</div>
+        <h3>Clínica Dental Odontal</h3>
+        <div class="niche">Dental • <span class="theme-chip">Clinical Teal &amp; White</span></div>
+      </a>
+      <a class="card" data-niche="Physiotherapy" data-country="Austria" href="./physiopraxis-wien/">
+        <div class="swatch-bar" style="background:#2f7a5b;"></div>
+        <div class="meta">P-16 • Vienna, Austria</div>
+        <h3>PhysioPraxis</h3>
+        <div class="niche">Physiotherapy • <span class="theme-chip">Botanical Sage &amp; Cream</span></div>
+      </a>
+      <a class="card" data-niche="Real Estate" data-country="Switzerland" href="./arnet-immobilien-zurich/">
+        <div class="swatch-bar" style="background:#9e7733;"></div>
+        <div class="meta">P-17 • Zurich, Switzerland</div>
+        <h3>Arnet Immobilien</h3>
+        <div class="niche">Real Estate • <span class="theme-chip">Architectural Ivory &amp; Navy</span></div>
+      </a>
+      <a class="card" data-niche="Legal" data-country="Portugal" href="./jose-paulo-pinho-lisbon/">
+        <div class="swatch-bar" style="background:#7a2e3a;"></div>
+        <div class="meta">P-18 • Lisbon, Portugal</div>
+        <h3>José Paulo Pinho Advogados</h3>
+        <div class="niche">Legal • <span class="theme-chip">Executive Parchment &amp; Burgundy</span></div>
+      </a>
+      <a class="card" data-niche="Veterinary" data-country="Austria" href="./tierarzt-wien-medivet/">
+        <div class="swatch-bar" style="background:#1e6fa3;"></div>
+        <div class="meta">P-19 • Vienna, Austria</div>
+        <h3>Tierarzt Wien (MediVet OG)</h3>
+        <div class="niche">Veterinary • <span class="theme-chip">Pet Care Sky &amp; White</span></div>
+      </a>
+      <a class="card" data-niche="Jewelry" data-country="Netherlands" href="./oogst-goudsmeden-amsterdam/">
+        <div class="swatch-bar" style="background:#d4af37;"></div>
+        <div class="meta">P-20 • Amsterdam, Netherlands</div>
+        <h3>Oogst Goudsmeden</h3>
+        <div class="niche">Jewelry • <span class="theme-chip">Atelier Obsidian &amp; Gold</span></div>
+      </a>
+    </div>
+  </div>
+  <script>
+    const btns = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('.card');
+    btns.forEach(btn => btn.addEventListener('click', () => {
+      btns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const f = btn.dataset.filter;
+      cards.forEach(c => c.style.display = (f === 'all' || c.dataset.niche === f) ? 'block' : 'none');
+    }));
+  </script>
+</body>
+</html>
